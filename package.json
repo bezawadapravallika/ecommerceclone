@@ -1,0 +1,16 @@
+{
+  "name": "ecommerceclone",
+  "version": "0.1.0",
+  "description": "A small e-commerce clone demo",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -c-1 . -p 8080",
+    "serve": "npx http-server -c-1 . -p 8080",
+    "dev": "npx http-server -c-1 . -p 8080",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}

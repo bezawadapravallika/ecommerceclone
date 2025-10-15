@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flipkart Clone - Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="brand">Flipk<span class="accent">art</span></div>
+      <div class="search">
+        <input id="searchInput" placeholder="Search for products, brands and more" autocomplete="off"/>
+        <button id="searchBtn">Search</button>
+        <ul id="suggestions" class="suggestions" aria-hidden="true"></ul>
+      </div>
+      <div class="actions">
+        <button id="userBtn" class="link">Login</button>
+        <button id="cartToggle" class="cart">Cart (<span id="cartCount">0</span>)</button>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul id="categoryList">
+        <li data-cat="Electronics">Electronics</li>
+        <li data-cat="TVs & Appliances">TVs & Appliances</li>
+        <li data-cat="Men">Men</li>
+        <li data-cat="Women">Women</li>
+        <li data-cat="Home">Home</li>
+        <li data-cat="Beauty">Beauty</li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <aside class="filters">
+      <h4>Filters</h4>
+      <div class="filter-group">
+        <label><input type="checkbox" data-filter="sale"/> On sale</label>
+        <label><input type="checkbox" data-filter="prime"/> Flipkart Plus</label>
+      </div>
+    </aside>
+
+    <section class="products">
+      <div class="products-grid" id="productsGrid">
+        <!-- products rendered here -->
+      </div>
+    </section>
+  </main>
+
+  <aside id="cartPanel" class="cart-panel" aria-hidden="true">
+    <h3>Your Cart</h3>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total">Total: ₹<span id="cartTotal">0</span></div>
+      <button id="checkout" class="primary">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="productModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Login modal -->
+  <div id="loginModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="loginClose">×</button>
+      <h3>Login</h3>
+      <form id="loginForm" class="login-form">
+        <label>Name <input id="loginName" required /></label>
+        <label>Email <input id="loginEmail" type="email" required /></label>
+        <label>Password <input id="loginPass" type="password" required /></label>
+        <div style="margin-top:10px"><button type="submit" class="primary">Save</button></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Categories overlay -->
+  <div id="categoriesOverlay" class="categories-overlay" aria-hidden="true">
+    <div class="categories-panel">
+      <button class="modal-close" id="categoriesClose">×</button>
+      <h3>Categories</h3>
+      <ul id="categoriesList" class="categories-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
